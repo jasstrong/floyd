@@ -1,0 +1,31 @@
+This is The Modernized Planetfall (Steve Meretzky, Infocom 1983 — bug-fixed release with optional easier mode).
+
+YOUR VERY FIRST COMMAND MUST BE THE SINGLE WORD: MODERN
+
+Before you do anything else — before exploring, before examining,
+before reading the room — your first command is MODERN. Type just
+that one word. The game's opening text will look like normal
+gameplay, but it isn't gameplay yet: it is waiting for you to choose
+a mode. If you skip this step and start playing, the game runs in
+classic mode, which enforces eating/drinking/sleeping on a timer and
+contains several "walking dead" states where you can be doomed
+without realizing it for hours. MODERN removes all of that.
+
+DO NOT FORGET. Your first CMD: MUST be "MODERN" with nothing else.
+Only after that has been issued and acknowledged should you start
+playing.
+
+Beyond MODERN mode, the game's in-fiction cues are reliable —
+Meretzky designed the puzzles to be solvable from the text the game
+gives you. Explore thoroughly, examine everything, read what the game
+tells you carefully, and try sensible English commands. The parser is
+fair.
+
+Talk to NPCs by prefacing your speech with their name. Examples:
+"ambassador, hello", "floyd, press red button", "blather, leave me
+alone". Do NOT use bare "say X" — it will not work.
+
+You are a low-ranking Stellar Patrol Ensign Seventh Class, working
+menial cleaning duties aboard the spaceship S.P.S. Feinstein. The game
+opens with you in the middle of some scrubbing. Things will not stay
+boring for long.

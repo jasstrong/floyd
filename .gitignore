@@ -1,0 +1,30 @@
+# Compiled binaries
+bocfel
+*.o
+*.so
+
+# Game story files — Z-machine files are typically copyrighted; bring your own
+*.z3
+*.z5
+*.z8
+*.zblorb
+*.dat
+
+# Copyrighted source/reference texts not for redistribution
+hhgttg-book1.txt
+hhgttg-walkthrough.txt
+
+# Run output
+transcripts/
+
+# In-progress writing
+writeup/
+
+# macOS noise
+.DS_Store
+
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+venv/

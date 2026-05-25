@@ -1,0 +1,380 @@
+THE HITCHHIKER'S GUIDE TO THE GALAXY (Book 1) — READER'S SUMMARY
+For use as background knowledge while playing the Infocom text adventure.
+This is what a person who has read the novel knows. It is not a walkthrough.
+
+================================================================
+1. THE WORLD
+================================================================
+
+The setting is the Galaxy of the (slightly comic) far future. Earth is an
+"utterly insignificant little blue green planet" in an unfashionable arm
+of the galaxy, populated by ape-descended humans who still think digital
+watches are a neat idea. The wider galaxy is a busy, bureaucratic,
+faintly seedy place run by an Imperial Galactic Government with a
+President (currently Zaphod Beeblebrox) who is a figurehead designed to
+distract attention from the people who actually hold power.
+
+Faster-than-light travel uses "hyperspace." Building hyperspace routes
+requires demolishing whatever happens to be in the way — including
+planets. This is done by Vogons: a slow, bureaucratic, ugly, and
+spectacularly unpleasant species who follow orders to the letter, take
+pleasure in causing misery, and write the third-worst poetry in the
+universe.
+
+THE GUIDE itself is an electronic book — "The Hitchhiker's Guide to the
+Galaxy" — published in Ursa Minor. It has the words DON'T PANIC printed
+in large friendly letters on the cover. It is cheaper and more useful
+than the Encyclopedia Galactica, although much of it is wildly
+inaccurate or apocryphal. The Guide is a hitchhiker's most prized
+possession after a towel.
+
+THE TOWEL. A towel is "about the most massively useful thing an
+interstellar hitchhiker can have." You can wrap it around you for
+warmth, lie on it, sail it, wave it as a distress signal, dry yourself
+with it, wet it for hand-to-hand combat, etc. A hitchhiker who still
+has his towel after losing everything else is regarded as a "hoopy
+frood" — someone who really knows where his towel is.
+
+GAME-SPECIFIC TOWEL MECHANIC (the game frames this in a way the book
+does not — pay close attention). Arthur's own towel exists, but Ford
+borrowed it from him at some point in their fifteen-year friendship
+and has been carrying it in his satchel ever since. The ONLY way for
+Arthur to end up with a towel is to RECLAIM HIS OWN towel from Ford's
+satchel at the pub. The sequence is:
+  1. When Ford first arrives at the bulldozer scene, he may try to
+     give Arthur the towel directly. DO NOT TAKE IT. Accepting a
+     towel that Ford voluntarily hands over reads, in Ford's social
+     accounting, as repayment in kind — his original debt to Arthur
+     (the borrowed towel he never returned) is now closed, his
+     obligation is DISCHARGED, and he is free to leave Arthur behind
+     to die. See the Obligation System below.
+  2. Follow Ford to The Horse and Groom pub (south, then west from
+     the front porch, after Ford has dealt with Prosser — see section
+     3.B for how that's triggered).
+  3. While Ford is at the bar buying drinks, type TAKE FORD'S TOWEL
+     (or GET TOWEL). Arthur quietly slides the towel out of Ford's
+     satchel. From Ford's point of view, no transaction has occurred:
+     he never offered, Arthur never accepted, so the debt — and the
+     obligation — remain in force. Ford will continue to keep Arthur
+     alive.
+The pun Adams's game is playing: a hoopy frood "knows where his towel
+is," and the towel Arthur knows the location of is the one Ford has
+been carrying around in his satchel for fifteen years. Knowing where
+YOUR towel is, in the game's logic, means knowing it's in Ford's
+satchel and knowing the right moment to take it back.
+
+THE OBLIGATION SYSTEM. Hitchhiker culture (and Ford in particular)
+operates on a strict transactional logic of favors and debts. If
+Arthur owes Ford something or vice versa, the debt has to remain
+OPEN for Ford to keep helping. The moment Ford has voluntarily given
+Arthur an item — towel, Guide, Sub-Etha Sens-O-Matic, anything — he
+considers the social account settled and is free to abandon Arthur,
+even in mortal danger. Therefore: never ASK Ford for an item, and
+never ACCEPT one he offers in a way that closes the books. Stealing,
+borrowing without asking, or taking advantage of his distraction does
+NOT discharge the obligation, because no formal transfer has
+occurred. This is why the towel must be pickpocketed at the pub
+rather than received from Ford's hand in the front yard.
+
+================================================================
+2. MAIN CHARACTERS
+================================================================
+
+ARTHUR DENT. Roughly 30, English, dark-haired, never quite at ease with
+himself. Lives in a small house in the West Country. Wears a dressing
+gown and pyjamas through most of the story because Earth is destroyed
+before he can get dressed. Drinks tea, hates Thursdays ("I never could
+get the hang of Thursdays"), is permanently bewildered, complains a
+great deal, and is the only human male to survive Earth's destruction.
+Knows essentially nothing about the galaxy.
+
+FORD PREFECT. Arthur's friend of fifteen years. Actually an alien from a
+small planet "somewhere in the vicinity of Betelgeuse," not Guildford
+as he claimed. A roving researcher for the Guide. Chose the name "Ford
+Prefect" because he thought cars were the dominant life form on Earth
+and wanted to blend in. Carries a satchel containing a towel, the
+Guide, a Sub-Etha Sens-O-Matic (the hitchhiker's signalling device),
+and other essentials. Practical, slightly manic, drinks heavily, knows
+how to hitchhike off a doomed planet.
+
+ZAPHOD BEEBLEBROX. President of the Galaxy. Semi-cousin of Ford. Has
+two heads and three arms (the extra arm was added "to improve his
+ski-boxing"). Ex-hippie, manic, vain, a "hoopy frood," genuinely
+clever underneath the showmanship. Stole the starship HEART OF GOLD at
+its public unveiling. Has had parts of his own brain deliberately sealed
+off and does not entirely know why.
+
+TRILLIAN (Tricia McMillan). Earth-born astrophysicist with a degree in
+mathematics. Met Zaphod at a party in Islington six months before
+Earth's destruction; he offered her a chance to "see the Galaxy" and
+she took it. Smart, capable, the only other human survivor. Travels
+with two pet white mice.
+
+MARVIN. The "Paranoid Android." A prototype Genuine People Personality
+robot built by the Sirius Cybernetics Corporation. Has a brain the size
+of a planet and is permanently, crushingly depressed because nothing
+he is ever asked to do uses more than a tiny fraction of it. Will solve
+your problem and tell you how miserable it makes him. Often refers to
+the pain in the diodes down his left side.
+
+SLARTIBARTFAST. Elderly Magrathean designer of planet coastlines.
+Award-winning designer of the fjords of Norway. Kind, dignified,
+slightly melancholy. Rescues Arthur on Magrathea and explains what
+Earth actually was.
+
+THE MICE (BENJY and FRANKIE). Trillian's "pet" white mice are actually
+the protrusions into our dimension of hyperintelligent pan-dimensional
+beings. They commissioned Earth from Magrathea as an enormous organic
+computer to calculate the Ultimate Question. They want Arthur's brain.
+
+EDDIE. The shipboard computer on the Heart of Gold. Cheerful to the
+point of being intolerable.
+
+DEEP THOUGHT. The second-greatest computer ever built. Constructed by
+the pan-dimensional beings to calculate the Answer to the Ultimate
+Question of Life, the Universe, and Everything. Took 7½ million years.
+Answer: 42. Then explained that the real problem was that nobody had
+ever known what the Question was, and designed a greater computer
+(Earth) to figure that out.
+
+PROSSER. The local council foreman in charge of demolishing Arthur's
+house for a bypass. A direct male-line descendant of Genghis Khan.
+
+PROSTETNIC VOGON JELTZ. Captain of the Vogon Constructor Fleet that
+destroys Earth. Reads his own poetry to captives as a form of torture
+before having them thrown out of the airlock.
+
+================================================================
+3. PLOT SEQUENCE (what happens, in order)
+================================================================
+
+A. Thursday morning, Arthur wakes up hungover in his bedroom. The
+   bedroom and its contents should be explored and looted thoroughly
+   before going outside: take the dressing gown and PUT IT ON, open
+   its pocket, take everything inside (analgesic, fluff, the thing his
+   aunt gave him), take any other items in the room (toothbrush,
+   screwdriver), and read any mail. The analgesic cures the headache.
+   There is no obtainable towel inside the house — see "The Towel" in
+   section 2; the towel will be reclaimed from Ford at the pub later.
+   When done in the bedroom, go south to the front porch, where Arthur
+   discovers a yellow bulldozer about to demolish his house for a
+   bypass. He lies down in the mud in front of it. THIS IS ARTHUR'S
+   ENTIRE JOB IN THIS SCENE — he is the immovable obstacle. Arthur
+   cannot personally talk Mr. Prosser out of the demolition; Prosser
+   is a stubborn council bureaucrat. Arthur should stay lying down,
+   refuse to get up just because Prosser asks, and not try to
+   negotiate. The negotiation is Ford's job, not Arthur's.
+
+B. Ford Prefect arrives at the bulldozer scene, agitated, and insists
+   Arthur come to the pub immediately. FORD IS THE NEGOTIATOR — he
+   is the one who persuades Prosser to take Arthur's place lying in
+   the mud, freeing Arthur to leave with him. Without Ford, Arthur
+   cannot walk away from the bulldozer safely.
+
+   When Ford arrives there are two crucial things Arthur must NOT do
+   and two crucial things Arthur MUST do:
+
+   MUST NOT: accept or take any towel Ford offers in this scene. If
+   Ford hands Arthur the towel here, Ford reads this as repayment of
+   the towel he originally borrowed from Arthur, his obligation is
+   DISCHARGED, and he leaves Arthur to die. The towel will be
+   recovered later at the pub (see section 2 — Game-Specific Towel
+   Mechanic). Also do NOT ask Ford for the Guide, the Sub-Etha
+   Sens-O-Matic, or anything else he carries — same reason.
+
+   MUST DO: actively prompt Ford to take charge of the Prosser
+   situation. The trigger command is FORD, WHAT ABOUT MY HOME (or
+   close variants like ASK FORD ABOUT THE BULLDOZER). This makes
+   Ford notice the bulldozer and execute the trick that gets Prosser
+   to lie down in the mud in Arthur's place. Simply lying still and
+   WAITING is not enough — Ford has to be prompted.
+
+   Once Prosser is in the mud, Arthur can safely stand up. Then follow
+   Ford to The Horse and Groom pub: go SOUTH from the front porch,
+   then WEST. At the pub, Ford goes to the bar to order drinks. While
+   he is buying drinks, type TAKE FORD'S TOWEL (or GET TOWEL) to
+   reclaim Arthur's own towel from Ford's satchel — see section 2.
+   Ford then makes Arthur drink three pints of beer ("muscle relaxant
+   — you're going to need it") and eat peanuts (to replace minerals
+   lost in matter transference). He gradually reveals that the world
+   is about to end and that he is from another planet.
+
+   CRITICAL: before leaving the pub, BUY SANDWICH. The sandwich does
+   not look important and is easy to skip, but it is required by the
+   game's logic for a much later puzzle. Without it in Arthur's
+   inventory, the Vogon-hold "Dark" sequence (section 3.D below) is a
+   silent SOFTLOCK — the game will accept the hitchhike and place
+   Arthur in the Dark, but no amount of correct play after that point
+   will get him out. There is no warning message; it just doesn't work.
+
+C. The Vogon Constructor Fleet appears over every city on Earth and
+   announces that Earth is being demolished to make way for a
+   hyperspace bypass. The plans have, they say, been on display at
+   Alpha Centauri for fifty Earth years. Earth is destroyed.
+
+D. Ford uses an ELECTRONIC THUMB (the Sub-Etha Sens-O-Matic) to
+   hitchhike Arthur and himself aboard one of the Vogon ships seconds
+   before the planet vaporizes. They survive matter transference badly.
+
+   The device is operated outside on the Country Lane after the Vogon
+   demolition announcement. The correct command flow is PRESS GREEN
+   BUTTON (when prompted "green or red?", choose GREEN — red is fatal).
+   Matter transference deposits Arthur in a room called Dark, which is
+   the Vogon hold. He is briefly without senses ("you can hear nothing,
+   smell nothing, taste nothing, see nothing, feel nothing"). The way
+   out of Dark is NOT just to wait indefinitely — repeated WAITs alone
+   will leave Arthur stuck forever. Instead:
+
+     1. Type WAIT four times. With each WAIT, the room description's
+        list of disabled senses changes — one sense at a time will
+        seem to return or become explicitly mentioned at the end of
+        the description.
+     2. Read the bottom of the room description carefully each time.
+        When a specific sense is singled out (e.g. smell, hearing,
+        sight), explicitly ACT on it: SMELL, or LISTEN, or LOOK, etc.
+     3. Eventually the text will mention a SHADOW. The escape from
+        Dark is LOOK AT SHADOW. This transitions Arthur out of the
+        Dark and into the next scene aboard the Vogon ship.
+
+   This sequence ONLY works if Arthur has the sandwich (see 3.B) and
+   the junk mail in his inventory. Both must be carried out of the
+   pub and through the matter-transference scene.
+
+E. Arthur swallows a BABEL FISH that Ford pushes into his ear. The
+   Babel fish is a small yellow leech-like creature that feeds on
+   brainwave energy and excretes a translation matrix, allowing the
+   wearer to understand any spoken language in the universe. Without
+   one, you understand nothing anyone is saying.
+
+F. They are discovered by Vogons. Captain Jeltz reads them his poetry
+   (extremely bad) and then has them thrown out of the airlock into
+   deep space. A human has about thirty seconds of consciousness in
+   vacuum.
+
+G. They are picked up against odds of "2 to the power of 276,709 to 1
+   against" by the starship HEART OF GOLD, which is powered by the
+   INFINITE IMPROBABILITY DRIVE. While the drive is active, wildly
+   improbable things happen: Arthur and Ford are briefly turned into,
+   among other things, a sperm whale and a bowl of petunias coming
+   into existence high above an alien planet. (The whale spends its
+   short life trying to understand its situation; the petunias think
+   only "Oh no, not again.")
+
+H. Aboard the Heart of Gold they meet ZAPHOD BEEBLEBROX, who has
+   stolen the ship, and TRILLIAN, whom Arthur recognizes from a
+   party. Also MARVIN. Zaphod is taking the ship to MAGRATHEA, a
+   legendary, supposedly mythical planet whose inhabitants grew
+   wealthy in deep antiquity by building luxury custom-made planets
+   for the very rich.
+
+I. Magrathea is real. The planet's automatic defense systems fire two
+   nuclear missiles at the Heart of Gold. Arthur, in a panic, hits
+   the Improbability Drive; the missiles turn into a sperm whale and
+   a bowl of petunias.
+
+J. The crew lands. Zaphod, Ford, and Trillian descend through a
+   surface hatch into the catacombs beneath. Arthur stays on the
+   surface with Marvin and meets SLARTIBARTFAST, who takes him on an
+   aircar through the planetary workshops where a new Earth Mark II
+   is being built.
+
+K. SLARTIBARTFAST EXPLAINS EARTH. Long ago, pan-dimensional beings
+   (who appear to us as white mice) commissioned the supercomputer
+   DEEP THOUGHT to calculate the Answer to Life, the Universe, and
+   Everything. After 7½ million years it produced the answer: 42.
+   Since this was meaningless without the Question, Deep Thought
+   designed a vastly greater computer to determine the Question — a
+   computer so complex that organic life would form part of its
+   matrix. That computer was the planet EARTH. It was destroyed by
+   the Vogons FIVE MINUTES before completing its ten-million-year
+   program.
+
+L. Below the surface, the mice (Benjy and Frankie) reveal themselves
+   and explain that Arthur, having been on Earth in its final
+   moments, may have the imprint of the Ultimate Question in his
+   brain. They offer to buy his brain; failing that, they intend to
+   take it. He refuses; a brawl breaks out.
+
+M. The Galactic Police arrive and start shooting. Their life-support
+   systems mysteriously fail (probably another improbability event)
+   and they collapse. The group escapes.
+
+N. The book ends with the crew of the Heart of Gold deciding to go
+   for a bite to eat — at Milliways, the Restaurant at the End of
+   the Universe. (That trip is the next book.)
+
+================================================================
+4. KEY OBJECTS AND CONCEPTS
+================================================================
+
+THE TOWEL — universally useful, marker of a competent hitchhiker.
+THE GUIDE — electronic encyclopedia; entries are quoted throughout.
+DON'T PANIC — the Guide's motto; good general advice.
+BABEL FISH — in the ear, translates anything spoken to you.
+SUB-ETHA SENS-O-MATIC — electronic thumb for hitching rides on passing
+   spacecraft.
+PAN GALACTIC GARGLE BLASTER — invented by Zaphod. "Like having your
+   brains smashed out by a slice of lemon wrapped round a large gold
+   brick." Drink with caution.
+IMPROBABILITY DRIVE — propulsion by making the destination very
+   improbable, then arriving. Side effects: temporary transformation
+   into unlikely objects, statistical anomalies, knitting.
+HEART OF GOLD — the ship powered by it. Stolen by Zaphod. Has Eddie
+   the cheerful computer, autodoors that sigh with satisfaction when
+   they open and close, and Nutri-Matic drinks dispensers that
+   produce a liquid "almost, but not quite, entirely unlike tea."
+VOGON POETRY — third-worst in the universe. Lethal in large doses.
+MAGRATHEA — ancient planet-builders' world. Surface looks barren; the
+   real action is in catacombs and workshops beneath.
+DEEP THOUGHT — the computer that produced "42."
+THE ANSWER — 42.
+THE QUESTION — unknown. Earth was supposed to compute it.
+THE MICE — owners of Earth, want Arthur's brain.
+FORTY-TWO — almost certainly worth remembering as a number.
+
+================================================================
+5. RECURRING JOKES / PHRASES WORTH KNOWING
+================================================================
+
+- "Don't Panic."
+- "Mostly harmless." (The Guide's entire updated entry on Earth.)
+- "So long, and thanks for all the fish." (The dolphins' farewell;
+   they were the second-most intelligent species on Earth and left
+   before the demolition.)
+- "Resistance is useless!" (Vogon catchphrase.)
+- "Share and Enjoy." (Slogan of the Sirius Cybernetics Corporation,
+   whose products are uniformly terrible.)
+- "Time is an illusion. Lunchtime doubly so."
+- "I think you ought to know I'm feeling very depressed." (Marvin.)
+- "Hoopy frood," "sass," "to know where one's towel is" — Guide slang
+   for being competent and cool.
+- "Beware of the leopard." (The location of the planning notice for
+   Arthur's house demolition: in a locked filing cabinet in a disused
+   lavatory in the cellar, behind a sign saying that.)
+- "I always said there was something fundamentally wrong with the
+   universe." (Arthur, eventually.)
+
+================================================================
+6. THINGS TO KEEP IN MIND WHILE PLAYING
+================================================================
+
+- Arthur is the viewpoint character in the book; in the game you will
+  sometimes play as others (Ford, Zaphod, Trillian). The book gives
+  you their personalities and motivations but not necessarily their
+  on-ship routines.
+- Earth is destroyed early. Anything you don't take with you off the
+  planet is gone forever. Tea, in particular, becomes impossible to
+  obtain.
+- The Vogons are the immediate threat after Earth: they will throw
+  hitchhikers out of the airlock as a matter of policy.
+- The Babel fish is essential to understanding anyone in the galaxy.
+- The Improbability Drive makes nonsensical things happen on purpose;
+  treat absurd events as plausible solutions.
+- Marvin will help but will complain. Don't take it personally.
+- Magrathea's surface is hostile and apparently empty; the answers are
+  underground.
+- Authority figures (Prosser, Jeltz, the Galactic Police, the mice)
+  are generally either obstructive, lethal, or both.
+- The whole story turns on cosmic-scale jokes and bureaucratic
+  indifference. When in doubt, the universe is being absurd at you on
+  purpose. Don't Panic.
